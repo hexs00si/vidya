@@ -1,0 +1,92 @@
+.section {
+  display: flex;
+  justify-content: center;
+  padding: 80px 24px;
+}
+
+.inner {
+  max-width: 960px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.heading {
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 400;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0;
+  width: 100%;
+}
+
+.step {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  position: relative;
+}
+
+.stepArrow::after {
+  content: "→";
+  position: absolute;
+  right: -14px;
+  top: 40px;
+  font-size: 22px;
+  color: var(--saffron-border);
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .stepArrow::after {
+    display: none;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.num {
+  font-family: "Instrument Serif", serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: var(--saffron-border);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.stepTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.stepDesc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 220px;
+}

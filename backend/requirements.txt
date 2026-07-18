@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+vaani-sdk
+python-dotenv
+pydantic

@@ -1,0 +1,39 @@
+:root {
+  --ink: #0f0e0c;
+  --ink-soft: #4a4740;
+  --ink-muted: #8a8680;
+  --paper: #faf8f4;
+  --saffron: #e86c2c;
+  --saffron-light: #fdf0e8;
+  --saffron-border: #f5c4a0;
+  --green: #1a6b3c;
+  --green-light: #e8f5ee;
+  --green-border: #b2d9c3;
+  --rule: #e2ddd7;
+  --white: #ffffff;
+  --red-light: #fef2f2;
+  --red: #b91c1c;
+  --red-border: #fecaca;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+hr.divider {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
